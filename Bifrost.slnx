@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="Bifrost.Core\Bifrost.Core.csproj" />
-  <Project Path="Bifrost.Test/Bifrost.Test.csproj" />
-</Solution>
