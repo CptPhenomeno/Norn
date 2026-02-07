@@ -5,10 +5,11 @@
         <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>disable</Nullable>
+        <RootNamespace>Norn.Test</RootNamespace>
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Huginn.Core\Huginn.Core.csproj" />
+      <ProjectReference Include="..\Norn.Core\Norn.Core.csproj" />
     </ItemGroup>
 
     <ItemGroup>

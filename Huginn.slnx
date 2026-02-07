@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="Huginn.Core\Huginn.Core.csproj" />
-  <Project Path="Huginn.Test\Huginn.Test.csproj" />
-</Solution>

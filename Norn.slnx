@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Norn.Core\Norn.Core.csproj" />
+  <Project Path="Norn.Test\Norn.Test.csproj" />
+</Solution>
