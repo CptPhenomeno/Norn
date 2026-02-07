@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Mimir.Core;
+namespace Huginn.Core;
 
 public interface IOracle
 {

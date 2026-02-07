@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="Mimir.Core\Mimir.Core.csproj" />
-  <Project Path="Mimir.Test\Mimir.Test.csproj" />
-</Solution>

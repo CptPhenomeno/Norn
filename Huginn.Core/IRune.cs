@@ -1,4 +1,4 @@
-﻿namespace Mimir.Core;
+﻿namespace Huginn.Core;
 
 public interface IRune;
 

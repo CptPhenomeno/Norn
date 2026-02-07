@@ -1,7 +1,7 @@
 using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Mimir.Core;
+namespace Huginn.Core;
 
 public static class ServiceCollectionExtensions
 {

@@ -1,4 +1,4 @@
-namespace Mimir.Core;
+namespace Huginn.Core;
 
 public class SeerWrapper<TRune, T>(ISeer<TRune, T> seer) : ISeer<IRune<T>, T> where TRune : IRune<T>
 {

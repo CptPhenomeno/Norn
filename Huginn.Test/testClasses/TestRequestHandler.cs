@@ -1,6 +1,6 @@
-using Mimir.Core;
+using Huginn.Core;
 
-namespace Mimir.Test.testClasses;
+namespace Huginn.Test.testClasses;
 
 public class TestRequestHandler : ISeer<TestRune>
 {

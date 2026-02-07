@@ -2,8 +2,8 @@
 
 using System.Collections;
 using System.Reflection;
-using Mimir.Core;
-using Mimir.Test.testClasses;
+using Huginn.Test.testClasses;
+using Huginn.Core;
 using Microsoft.Extensions.DependencyInjection;
 
 var serviceCollection = new ServiceCollection();
