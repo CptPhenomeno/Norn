@@ -1,3 +1,5 @@
+using Messenger.Abstractions;
+
 namespace Messenger;
 
 internal class CommandHandlerAdapter<TCommand>(ICommandHandler<TCommand> handler)

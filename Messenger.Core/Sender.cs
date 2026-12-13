@@ -1,4 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
+using Messenger.Abstractions;
 
 namespace Messenger;
 

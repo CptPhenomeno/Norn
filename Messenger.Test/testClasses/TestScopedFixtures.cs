@@ -1,4 +1,4 @@
-using Messenger;
+using Messenger.Abstractions;
 
 namespace Messenger.Test.testClasses;
 

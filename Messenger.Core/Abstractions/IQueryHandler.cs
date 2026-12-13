@@ -1,4 +1,4 @@
-namespace Messenger;
+namespace Messenger.Abstractions;
 
 public interface IQueryHandler<in TQuery, TResponse>
     where TQuery : IQuery<TResponse>

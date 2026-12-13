@@ -1,4 +1,4 @@
-namespace Messenger;
+namespace Messenger.Abstractions;
 
 public interface ISender
 {

@@ -1,7 +1,8 @@
 using System.Reflection;
 using AwesomeAssertions;
 using Microsoft.Extensions.DependencyInjection;
-using Messenger;
+using Messenger.Abstractions;
+using Messenger.DependencyInjection;
 using Messenger.Test.testClasses;
 using Xunit;
 

@@ -1,4 +1,4 @@
-namespace Messenger;
+namespace Messenger.Abstractions;
 
 public interface ICommandHandler<in TCommand>
     where TCommand : ICommand

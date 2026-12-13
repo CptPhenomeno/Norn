@@ -1,7 +1,8 @@
 using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
+using Messenger.Abstractions;
 
-namespace Messenger;
+namespace Messenger.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {

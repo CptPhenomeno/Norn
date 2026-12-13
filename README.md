@@ -31,12 +31,16 @@ e ai metodi `Handle` degli handler con l'epica dedicata alla propagazione
 del token (card MSG-23), non fa parte dell'epica di rinomina, che non cambia
 comportamenti.
 
-### Naming del progetto core: `Messenger.Core`, namespace `Messenger`
+### Naming del progetto core: `Messenger.Core`
 
 Il progetto e l'assembly della libreria si chiamano `Messenger.Core`, il
-progetto di test `Messenger.Test`; il namespace pubblico è comunque
-`Messenger` (i file della libreria dichiarano `namespace Messenger;`).
+progetto di test `Messenger.Test`. I namespace pubblici rispecchiano le
+cartelle del progetto core: i contratti (`IMessage`, `ICommand`,
+`IQuery<TResponse>`, handler e `ISender`) stanno in `Messenger.Abstractions`,
+l'estensione di registrazione `AddMessenger` in
+`Messenger.DependencyInjection`; le implementazioni interne restano nel
+namespace `Messenger`.
 
-Motivazione: si mantiene la convenzione `*.Core` già in uso nel repo, mentre
-i consumer vedono solo il namespace stabile `Messenger`, indipendente dal
-nome dell'assembly.
+Motivazione: si mantiene la convenzione `*.Core` già in uso nel repo, e i
+namespace pubblici allineati alle cartelle rendono subito riconoscibile il
+ruolo di ogni tipo ai consumer, indipendentemente dal nome dell'assembly.
