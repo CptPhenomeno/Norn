@@ -6,9 +6,8 @@ using Messenger.Test.testClasses;
 var serviceCollection = new ServiceCollection();
 serviceCollection.AddMessenger([Assembly.GetExecutingAssembly()]);
 var serviceProvider = serviceCollection.BuildServiceProvider();
-var sender = serviceProvider.GetService<ISender>();
+var sender = serviceProvider.GetRequiredService<ISender>();
 
-Check(sender is not null, "AddMessenger rende ISender risolvibile");
 Check(serviceProvider.GetService<ICommandHandler<TestCommand>>() is not null,
     "AddMessenger registra l'handler del command di test");
 Check(serviceProvider.GetService<IQueryHandler<TestIntQuery, int>>() is not null,
