@@ -18,7 +18,7 @@ public static class ServiceCollectionExtensions
                 .WithTransientLifetime()
         );
 
-        services.AddTransient<ISender, Sender>();
+        services.AddScoped<ISender, Sender>();
         return services;
     }
 }
