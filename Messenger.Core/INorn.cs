@@ -1,14 +1,14 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Norn.Core;
+namespace Messenger;
 
-public interface INorn
+public interface IDispatcher
 {
     Task WeaveFate<TFate>(TFate fate) where TFate : IFate;
     Task<TOutcome> WeaveFate<TOutcome>(IFate<TOutcome> fate);
 }
 
-internal class Norn(IServiceProvider serviceProvider) : INorn
+internal class Dispatcher(IServiceProvider serviceProvider) : IDispatcher
 {
     public Task WeaveFate<TFate>(TFate fate) where TFate : IFate
     {

@@ -1,4 +1,4 @@
-namespace Norn.Core;
+namespace Messenger;
 
 public interface IFateThread<in TFate> where TFate : IFate
 {

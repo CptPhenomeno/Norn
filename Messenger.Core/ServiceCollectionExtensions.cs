@@ -1,11 +1,11 @@
 using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Norn.Core;
+namespace Messenger;
 
 public static class ServiceCollectionExtensions
 {
-    public static IServiceCollection AddOracle(this IServiceCollection services, Assembly[] assemblies)
+    public static IServiceCollection AddMessenger(this IServiceCollection services, Assembly[] assemblies)
     {
         services.Scan(scan =>
             scan.FromAssemblies(assemblies)
@@ -17,7 +17,7 @@ public static class ServiceCollectionExtensions
                 .WithTransientLifetime()
         );
 
-        services.AddTransient<INorn, Norn>();
+        services.AddTransient<IDispatcher, Dispatcher>();
         return services;
     }
 }

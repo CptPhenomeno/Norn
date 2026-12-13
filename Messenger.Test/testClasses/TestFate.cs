@@ -1,6 +1,6 @@
-using Norn.Core;
+using Messenger;
 
-namespace Norn.Test.testClasses;
+namespace Messenger.Test.testClasses;
 
 public record TestFate : IFate;
 
