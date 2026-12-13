@@ -332,3 +332,6 @@ ASALocalRun/
 
 # Not include devcontainers
 .devcontainer/
+
+# kb kanban board (local working state, never tracked)
+.kanban/
