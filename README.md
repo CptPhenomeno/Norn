@@ -6,7 +6,7 @@ command e query tramite `ISender`, senza conoscere risoluzione dei servizi
 né plumbing di dependency injection.
 
 Questa sezione registra le decisioni sulla forma dell'API pubblica prese
-durante l'epica di rinomina Norn → Messenger (board `kb`, card MSG-3). La
+durante l'epica di rinomina in Messenger (board `kb`, card MSG-3). La
 documentazione completa d'uso della libreria è il lavoro della card MSG-34.
 
 ## Decisioni di API

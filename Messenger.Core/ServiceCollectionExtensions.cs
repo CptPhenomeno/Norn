@@ -9,15 +9,15 @@ public static class ServiceCollectionExtensions
     {
         services.Scan(scan =>
             scan.FromAssemblies(assemblies)
-                .AddClasses(c => c.AssignableTo(typeof(IFateThread<>)))
+                .AddClasses(c => c.AssignableTo(typeof(ICommandHandler<>)))
                 .AsImplementedInterfaces()
                 .WithTransientLifetime()
-                .AddClasses(c => c.AssignableTo(typeof(IFateThread<,>)))
+                .AddClasses(c => c.AssignableTo(typeof(IQueryHandler<,>)))
                 .AsImplementedInterfaces()
                 .WithTransientLifetime()
         );
 
-        services.AddTransient<IDispatcher, Dispatcher>();
+        services.AddTransient<ISender, Sender>();
         return services;
     }
 }
