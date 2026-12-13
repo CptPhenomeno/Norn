@@ -2,12 +2,6 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Messenger;
 
-public interface ISender
-{
-    Task Send(ICommand command);
-    Task<TResponse> Send<TResponse>(IQuery<TResponse> query);
-}
-
 internal class Sender(IServiceProvider serviceProvider) : ISender
 {
     public Task Send(ICommand command)
@@ -46,4 +40,3 @@ internal class Sender(IServiceProvider serviceProvider) : ISender
         return adapter.Handle(query);
     }
 }
-
