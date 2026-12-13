@@ -90,5 +90,6 @@ public class ScopedDispatchTests
 
         senderA2.Should().BeSameAs(senderA1);
         senderB.Should().NotBeSameAs(senderA1);
+        senderB.Should().NotBeSameAs(senderA2);
     }
 }
