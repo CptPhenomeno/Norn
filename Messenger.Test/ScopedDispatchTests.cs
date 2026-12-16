@@ -8,6 +8,9 @@ using Xunit;
 
 namespace Messenger.Test;
 
+// Stessa collection di HandlerLifetimeTests: condividono gli statici della
+// fixture handler e devono essere eseguiti in sequenza da xUnit.
+[Collection("HandlerStatics")]
 public class ScopedDispatchTests
 {
     private static ServiceProvider CreateProvider()
